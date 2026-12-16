@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(259%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(289%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EC%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#777b14">
+<meta name="description" content="Chapter 10 Food Security Quest! | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/chapter-10-food-security-quest/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chapter 10 Food Security Quest!">
+<meta property="og:title" content="Chapter 10 Food Security Quest!">
+<meta property="og:description" content="Chapter 10 Food Security Quest! | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/chapter-10-food-security-quest/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fchapter-10-food-security-quest%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Chapter 10 Food Security Quest!">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chapter 10 Food Security Quest!">
+<meta name="twitter:description" content="Chapter 10 Food Security Quest! | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fchapter-10-food-security-quest%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Chapter 10 Food Security Quest!">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 10 Food Security Quest!</title>
+  <style>
+    :root {
+      --bg-1: #ff6b6b;
+      --bg-2: #feca57;
+      --bg-3: #48dbfb;
+      --bg-4: #ff9ff3;
+      --card: rgba(255, 255, 255, 0.94);
+      --ink: #1e272e;
+      --muted: #576574;
+      --primary: #5f27cd;
+      --primary-2: #341f97;
+      --success: #10ac84;
+      --danger: #ee5253;
+      --accent: #ff9f43;
+      --radius: 22px;
+      --shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--bg-1), var(--bg-2), var(--bg-3), var(--bg-4));
+      background-size: 300% 300%;
+      animation: bgShift 14s ease infinite;
+      color: var(--ink);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .app {
+      width: 100%;
+      max-width: 820px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      position: relative;
+      border: 4px solid #ffffff;
+    }
+
+    header.top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #ff9f43, #ee5253);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      color: #fff;
+      box-shadow: 0 6px 14px rgba(238, 82, 83, 0.35);
+    }
+
+    h1 {
+      font-size: clamp(1.25rem, 3vw, 1.7rem);
+      color: var(--primary-2);
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      border-radius: 14px;
+      font-weight: 700;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.2s ease;
+    }
+
+    button:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+
+    button:active:not(:disabled) {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-ghost {
+      background: #f1f2f6;
+      color: var(--ink);
+      padding: 9px 13px;
+      font-size: 0.85rem;
+      box-shadow: 0 3px 0 #dfe4ea;
+    }
+
+    .btn-ghost.active {
+      background: #dff9fb;
+      color: #0984e3;
+      box-shadow: 0 3px 0 #74b9ff;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .stats-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .stat-box {
+      background: #f8f9fa;
+      border-radius: 16px;
+      padding: 10px 12px;
+      text-align: center;
+      border: 2px solid #edf2f7;
+    }
+
+    .stat-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .stat-val {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--primary);
+      margin-top: 2px;
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 12px;
+      background: #e9ecef;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #10ac84, #48dbfb, #5f27cd, #ff9f43);
+      transition: width 0.35s ease;
+      border-radius: 999px;
+    }
+
+    .question-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f9f7ff 100%);
+      border: 3px solid #e0d8ff;
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .q-text {
+      font-size: clamp(1.05rem, 2.4vw, 1.28rem);
+      font-weight: 800;
+      line-height: 1.45;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .opt-btn {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 16px;
+      font-size: 0.98rem;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 5px 0 rgba(0, 0, 0, 0.16);
+    }
+
+    .opt-0 { background: linear-gradient(135deg, #ff6b6b, #ee5253); }
+    .opt-1 { background: linear-gradient(135deg, #48dbfb, #0abde3); }
+    .opt-2 { background: linear-gradient(135deg, #feca57, #ff9f43); color: #1e272e; }
+    .opt-3 { background: linear-gradient(135deg, #a55eea, #5f27cd); }
+
+    .opt-letter {
+      background: rgba(255, 255, 255, 0.28);
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .opt-2 .opt-letter {
+      background: rgba(0, 0, 0, 0.1);
+    }
+
+    .opt-btn.correct {
+      background: linear-gradient(135deg, #1dd1a1, #10ac84) !important;
+      color: #fff !important;
+      box-shadow: 0 5px 0 #096b52 !important;
+      animation: popBounce 0.35s ease;
+    }
+
+    .opt-btn.wrong {
+      background: linear-gradient(135deg, #ff7675, #d63031) !important;
+      color: #fff !important;
+      box-shadow: 0 5px 0 #8a1c1c !important;
+      animation: shake 0.35s ease;
+    }
+
+    @keyframes popBounce {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px); }
+      75% { transform: translateX(6px); }
+    }
+
+    .feedback-banner {
+      min-height: 58px;
+      border-radius: 16px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      background: #f1f2f6;
+      color: var(--muted);
+    }
+
+    .feedback-banner.good {
+      background: #d1fae5;
+      color: #065f46;
+      border: 2px solid #34d399;
+    }
+
+    .feedback-banner.bad {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 2px solid #f87171;
+    }
+
+    .footer-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #5f27cd, #341f97);
+      color: #fff;
+      padding: 12px 22px;
+      font-size: 1rem;
+      box-shadow: 0 5px 0 #1e1058;
+    }
+
+    .btn-next {
+      background: linear-gradient(135deg, #10ac84, #01a3a4);
+      color: #fff;
+      padding: 12px 22px;
+      font-size: 1rem;
+      box-shadow: 0 5px 0 #076869;
+    }
+
+    .summary-box {
+      text-align: center;
+      padding: 24px 16px;
+    }
+
+    .trophy {
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+
+    .summary-score {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--primary);
+      margin: 8px 0 14px;
+    }
+
+    .confetti-piece {
+      position: fixed;
+      top: -16px;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 999;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0.9;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="badge">🌾</div>
+        <div>
+          <h1>Food Security & Nutrition Quest</h1>
+          <div class="subtitle">Class 10 Chapter 10 Interactive Quiz Game</div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="sfxToggle" class="btn-ghost active" type="button">🔊 SFX: ON</button>
+        <button id="voiceToggle" class="btn-ghost active" type="button">🗣️ Voice: ON</button>
+        <button id="restartBtn" class="btn-ghost" type="button">🔄 Restart</button>
+      </div>
+    </header>
+
+    <section class="stats-row">
+      <div class="stat-box">
+        <div class="stat-label">Score</div>
+        <div id="scoreVal" class="stat-val">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Streak</div>
+        <div id="streakVal" class="stat-val">0 🔥</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Question</div>
+        <div id="qNumVal" class="stat-val">1 / 15</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Timer</div>
+        <div id="timerVal" class="stat-val">20s</div>
+      </div>
+    </section>
+
+    <div class="progress-wrap">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+    <main id="gameArea">
+      <div class="question-card">
+        <div class="q-meta">
+          <span id="qTopic">Chapter 10 • MCQs</span>
+          <span id="qPoints">+100 pts</span>
+        </div>
+        <div id="qText" class="q-text">Loading question...</div>
+        <div id="optionsGrid" class="options-grid"></div>
+      </div>
+
+      <div id="feedbackBanner" class="feedback-banner">
+        <span id="feedbackText">Pick an answer to earn points and hear your compliment!</span>
+      </div>
+
+      <div class="footer-actions">
+        <button id="readQuestionBtn" class="btn-ghost" type="button">🎙️ Read Question Aloud</button>
+        <button id="nextBtn" class="btn-next" type="button" disabled>Next Question ➡️</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const QUESTIONS = [
+      {
+        q: "Minimum Supporting Price is declared by the government agency for every ____.",
+        options: ["Two years", "Year", "Six months", "Five years"],
+        answer: 1,
+        topic: "MSP & Crops"
+      },
+      {
+        q: "An example of fine cereals is ____.",
+        options: ["Jowar", "Bajra", "Ragi", "Wheat"],
+        answer: 3,
+        topic: "Cereals"
+      },
+      {
+        q: "National Food Security Act legalises the people's right to ____.",
+        options: ["Work", "Food", "Education", "Information"],
+        answer: 1,
+        topic: "Food Security Act"
+      },
+      {
+        q: "Which of the following is related to the Public Distribution System (PDS)?",
+        options: ["Self Help Groups", "Banks", "Fair price shops", "Rythu Bazar"],
+        answer: 2,
+        topic: "PDS & Ration Shops"
+      },
+      {
+        q: "Antyodaya card holders are entitled to get how much food grains per month per family?",
+        options: ["25 kgs", "35 kgs", "45 kgs", "15 kgs"],
+        answer: 1,
+        topic: "Antyodaya Scheme"
+      },
+      {
+        q: "NIN stands for ____.",
+        options: [
+          "National Institute of Nutrition",
+          "National Information centre for Nutrition",
+          "Nice Institute of nutrition",
+          "Nagaland Institute of Nutrition"
+        ],
+        answer: 0,
+        topic: "Nutrition Institutes"
+      },
+      {
+        q: "____ for blood formation is provided through green leafy vegetables, ragi, etc.",
+        options: ["Vitamins", "Iron", "Proteins", "Carbohydrates"],
+        answer: 1,
+        topic: "Nutrients"
+      },
+      {
+        q: "What helps in growth and regeneration of body tissues?",
+        options: ["Carbohydrates", "Proteins", "Vitamins", "Minerals"],
+        answer: 1,
+        topic: "Nutrients"
+      },
+      {
+        q: "Every person should eat ____ grams of vegetables according to nutritionists.",
+        options: ["100", "300", "180", "250"],
+        answer: 1,
+        topic: "Dietary Guidelines"
+      },
+      {
+        q: "The nutritional status among adult men and women is measured using ____.",
+        options: ["MBI", "BMI", "IBM", "MIB"],
+        answer: 1,
+        topic: "Health & BMI"
+      },
+      {
+        q: "BMI < 18.5 indicates ____.",
+        options: ["Energy deficiency", "Energy efficiency", "Obesity", "None"],
+        answer: 0,
+        topic: "Health & BMI"
+      },
+      {
+        q: "The scheme that is being implemented to solve the problem of malnutrition is the ____.",
+        options: [
+          "Integrated Child Welfare Scheme",
+          "System of organizing toilets",
+          "Swachh Bharat Programme",
+          "Mid-day Meals Programme"
+        ],
+        answer: 3,
+        topic: "Nutrition Programs"
+      },
+      {
+        q: "Minimum support price is decided by ____.",
+        options: ["Farmers", "Government", "Mediators", "Traders"],
+        answer: 1,
+        topic: "MSP & Crops"
+      },
+      {
+        q: "B.M.I. means ____.",
+        options: [
+          "Body Mass Index",
+          "Body Measure Index",
+          "Body Minimum Index",
+          "Body Maximum Index"
+        ],
+        answer: 0,
+        topic: "Health & BMI"
+      },
+      {
+        q: "FCI means ____.",
+        options: [
+          "Foreign Co-operation with India",
+          "Food Corporation of India",
+          "Fossils Corporation of India",
+          "Food Coming to India"
+        ],
+        answer: 1,
+        topic: "Food Agencies"
+      }
+    ];
+
+    const COMPLIMENTS = [
+      "Superb job! Your brain is sparkling!",
+      "Awesome answer! You nailed it!",
+      "Brilliant thinking! Keep that streak alive!",
+      "Fantastic work! You are on fire!",
+      "Spot on! Smart and sharp as ever!",
+      "Marvelous! You know your stuff!"
+    ];
+
+    const LETTERS = ["A", "B", "C", "D"];
+
+    let sfxOn = true;
+    let voiceOn = true;
+    let currentIndex = 0;
+    let score = 0;
+    let streak = 0;
+    let answered = false;
+    let timeLeft = 20;
+    let timerId = null;
+    let audioCtx = null;
+
+    const scoreVal = document.getElementById("scoreVal");
+    const streakVal = document.getElementById("streakVal");
+    const qNumVal = document.getElementById("qNumVal");
+    const timerVal = document.getElementById("timerVal");
+    const progressBar = document.getElementById("progressBar");
+    const qTopic = document.getElementById("qTopic");
+    const qText = document.getElementById("qText");
+    const optionsGrid = document.getElementById("optionsGrid");
+    const feedbackBanner = document.getElementById("feedbackBanner");
+    const feedbackText = document.getElementById("feedbackText");
+    const nextBtn = document.getElementById("nextBtn");
+    const restartBtn = document.getElementById("restartBtn");
+    const sfxToggle = document.getElementById("sfxToggle");
+    const voiceToggle = document.getElementById("voiceToggle");
+    const readQuestionBtn = document.getElementById("readQuestionBtn");
+    const gameArea = document.getElementById("gameArea");
+
+    function getAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) audioCtx = new AudioContextClass();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, duration, type = "sine", delay = 0, gainPeak = 0.16) {
+      if (!sfxOn) return;
+      const ctx = getAudioContext();
+      if (!ctx) return;
+
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(gainPeak, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.02);
+    }
+
+    function playCorrectSound() {
+      playTone(523.25, 0.14, "triangle", 0, 0.18);
+      playTone(659.25, 0.14, "triangle", 0.11, 0.18);
+      playTone(783.99, 0.26, "triangle", 0.22, 0.2);
+    }
+
+    function playWrongSound() {
+      playTone(260, 0.18, "sawtooth", 0, 0.12);
+      playTone(195, 0.28, "sawtooth", 0.16, 0.12);
+    }
+
+    function playClickSound() {
+      playTone(440, 0.06, "sine", 0, 0.08);
+    }
+
+    function speak(text) {
+      if (!voiceOn || !("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.rate = 1.05;
+      utter.pitch = 1.15;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function spawnConfetti(count = 28) {
+      const colors = ["#ff6b6b", "#feca57", "#48dbfb", "#1dd1a1", "#a55eea", "#ff9ff3"];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti-piece";
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.background = colors[i % colors.length];
+        piece.style.animationDuration = (1.6 + Math.random() * 1.4) + "s";
+        piece.style.animationDelay = (Math.random() * 0.25) + "s";
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 3200);
+      }
+    }
+
+    function updateStats() {
+      scoreVal.textContent = score;
+      streakVal.textContent = `${streak} 🔥`;
+      qNumVal.textContent = `${Math.min(currentIndex + 1, QUESTIONS.length)} / ${QUESTIONS.length}`;
+      progressBar.style.width = `${(currentIndex / QUESTIONS.length) * 100}%`;
+    }
+
+    function startTimer() {
+      clearInterval(timerId);
+      timeLeft = 20;
+      timerVal.textContent = `${timeLeft}s`;
+      timerId = setInterval(() => {
+        if (answered) return;
+        timeLeft--;
+        timerVal.textContent = `${timeLeft}s`;
+        if (timeLeft <= 0) {
+          clearInterval(timerId);
+          handleTimeout();
+        }
+      }, 1000);
+    }
+
+    function handleTimeout() {
+      answered = true;
+      streak = 0;
+      updateStats();
+      playWrongSound();
+      const item = QUESTIONS[currentIndex];
+      const btns = optionsGrid.querySelectorAll(".opt-btn");
+      btns[item.answer].classList.add("correct");
+      btns.forEach(b => (b.disabled = true));
+      feedbackBanner.className = "feedback-banner bad";
+      const msg = `Time's up! The right answer is ${LETTERS[item.answer]}: ${item.options[item.answer]}.`;
+      feedbackText.textContent = `⏰ ${msg}`;
+      speak(msg);
+      nextBtn.disabled = false;
+    }
+
+    function renderQuestion() {
+      answered = false;
+      nextBtn.disabled = true;
+      feedbackBanner.className = "feedback-banner";
+      feedbackText.textContent = "Pick an answer to earn points and hear your compliment!";
+      updateStats();
+
+      const item = QUESTIONS[currentIndex];
+      qTopic.textContent = `Chapter 10 • ${item.topic}`;
+      qText.textContent = `${currentIndex + 1}. ${item.q}`;
+      optionsGrid.innerHTML = "";
+
+      item.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `opt-btn opt-${idx}`;
+        btn.innerHTML = `<span class="opt-letter">${LETTERS[idx]}</span><span>${opt}</span>`;
+        btn.addEventListener("click", () => selectOption(idx, btn));
+        optionsGrid.appendChild(btn);
+      });
+
+      startTimer();
+    }
+
+    function selectOption(idx, clickedBtn) {
+      if (answered) return;
+      answered = true;
+      clearInterval(timerId);
+
+      const item = QUESTIONS[currentIndex];
+      const allBtns = optionsGrid.querySelectorAll(".opt-btn");
+      allBtns.forEach(b => (b.disabled = true));
+
+      if (idx === item.answer) {
+        streak++;
+        const earned = 100 + timeLeft * 5 + (streak - 1) * 15;
+        score += earned;
+        clickedBtn.classList.add("correct");
+        playCorrectSound();
+        spawnConfetti(22);
+
+        const compliment = COMPLIMENTS[Math.floor(Math.random() * COMPLIMENTS.length)];
+        feedbackBanner.className = "feedback-banner good";
+        feedbackText.textContent = `🎉 ${compliment} (+${earned} pts)`;
+        speak(compliment);
+      } else {
+        streak = 0;
+        clickedBtn.classList.add("wrong");
+        allBtns[item.answer].classList.add("correct");
+        playWrongSound();
+
+        feedbackBanner.className = "feedback-banner bad";
+        const msg = `Nice try! Correct answer: ${LETTERS[item.answer]} (${item.options[item.answer]}).`;
+        feedbackText.textContent = `💡 ${msg}`;
+        speak(msg);
+      }
+
+      updateStats();
+      nextBtn.disabled = false;
+    }
+
+    function showSummary() {
+      clearInterval(timerId);
+      progressBar.style.width = "100%";
+      const maxApprox = QUESTIONS.length * 200;
+      const pct = Math.min(100, Math.round((score / maxApprox) * 100));
+      let farewell = "You are a true Food Security champion! Outstanding effort!";
+      if (pct < 45) farewell = "Good practice round! Play again to boost your score and streak!";
+      else if (pct < 75) farewell = "Great job! You know plenty about food security and nutrition!";
+
+      spawnConfetti(45);
+      playCorrectSound();
+      speak(farewell);
+
+      gameArea.innerHTML = `
+        <div class="question-card summary-box">
+          <div class="trophy">🏆</div>
+          <h2>Quest Complete!</h2>
+          <div class="summary-score">${score} Points</div>
+          <p style="font-size:1.05rem;font-weight:700;margin-bottom:18px;color:#341f97;">${farewell}</p>
+          <button id="playAgainBtn" class="btn-primary" type="button">🚀 Play Again</button>
+        </div>
+      `;
+
+      document.getElementById("playAgainBtn").addEventListener("click", () => {
+        playClickSound();
+        restartGame();
+      });
+    }
+
+    function restartGame() {
+      clearInterval(timerId);
+      currentIndex = 0;
+      score = 0;
+      streak = 0;
+      gameArea.innerHTML = `
+        <div class="question-card">
+          <div class="q-meta">
+            <span id="qTopic">Chapter 10 • MCQs</span>
+            <span id="qPoints">+100 pts</span>
+          </div>
+          <div id="qText" class="q-text"></div>
+          <div id="optionsGrid" class="options-grid"></div>
+        </div>
+        <div id="feedbackBanner" class="feedback-banner">
+          <span id="feedbackText">Pick an answer to earn points and hear your compliment!</span>
+        </div>
+        <div class="footer-actions">
+          <button id="readQuestionBtn" class="btn-ghost" type="button">🎙️ Read Question Aloud</button>
+          <button id="nextBtn" class="btn-next" type="button" disabled>Next Question ➡️</button>
+        </div>
+      `;
+      rebindDynamicButtons();
+      renderQuestion();
+    }
+
+    function rebindDynamicButtons() {
+      const nBtn = document.getElementById("nextBtn");
+      const rBtn = document.getElementById("readQuestionBtn");
+      nBtn.addEventListener("click", () => {
+        playClickSound();
+        currentIndex++;
+        if (currentIndex < QUESTIONS.length) {
+          renderQuestion();
+        } else {
+          showSummary();
+        }
+      });
+      rBtn.addEventListener("click", () => {
+        playClickSound();
+        const item = QUESTIONS[currentIndex];
+        const optsSpoken = item.options.map((o, i) => `${LETTERS[i]}: ${o}`).join(". ");
+        speak(`${item.q}. Options: ${optsSpoken}`);
+      });
+    }
+
+    sfxToggle.addEventListener("click", () => {
+      sfxOn = !sfxOn;
+      sfxToggle.textContent = sfxOn ? "🔊 SFX: ON" : "🔇 SFX: OFF";
+      sfxToggle.classList.toggle("active", sfxOn);
+      if (sfxOn) playClickSound();
+    });
+
+    voiceToggle.addEventListener("click", () => {
+      voiceOn = !voiceOn;
+      voiceToggle.textContent = voiceOn ? "🗣️ Voice: ON" : "🤐 Voice: OFF";
+      voiceToggle.classList.toggle("active", voiceOn);
+      if (!voiceOn && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      } else if (voiceOn) {
+        speak("Voice compliments enabled!");
+      }
+    });
+
+    restartBtn.addEventListener("click", () => {
+      playClickSound();
+      restartGame();
+    });
+
+    rebindDynamicButtons();
+    renderQuestion();
+  </script>
+</body>
+</html>
+
